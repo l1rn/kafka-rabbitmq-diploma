@@ -1,8 +1,8 @@
-benchmark_start_time_seconds{broker="kafka",mode="producer"} 1780161579
+benchmark_start_time_seconds{broker="kafka",mode="producer"} 1780232841
 benchmark_total_messages{broker="kafka",mode="producer"} 50000
-benchmark_duration_seconds{broker="kafka",mode="producer"} 0.128036
-benchmark_throughput_msg_per_sec{broker="kafka",mode="producer"} 390515.26
-benchmark_throughput_mb_per_sec{broker="kafka",mode="producer"} 381.36
-benchmark_latency_p50_seconds{broker="kafka",mode="producer"} 0.009584
-benchmark_latency_p95_seconds{broker="kafka",mode="producer"} 0.011627
-benchmark_latency_p99_seconds{broker="kafka",mode="producer"} 0.014861
+benchmark_duration_seconds{broker="kafka",mode="producer"} 0.253197
+benchmark_throughput_msg_per_sec{broker="kafka",mode="producer"} 197474.66
+benchmark_throughput_mb_per_sec{broker="kafka",mode="producer"} 192.85
+benchmark_latency_p50_seconds{broker="kafka",mode="producer"} 0.018390
+benchmark_latency_p95_seconds{broker="kafka",mode="producer"} 0.027149
+benchmark_latency_p99_seconds{broker="kafka",mode="producer"} 0.029600

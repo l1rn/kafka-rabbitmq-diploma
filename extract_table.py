@@ -130,19 +130,27 @@ def extract_scenario_4():
     
     for broker in brokers:
         for count in clients:
-            # Producers
-            prod_path = f"{BASE_DIR}/sc4/{broker}_producer_prepopulate_run{count}.prom"
+            prod_path = f"{BASE_DIR}/sc4/{broker}_producer-only_run{count}.prom"
             prod_metrics = get_all_metrics(prod_path)
             if prod_metrics:
-                prod_row = {"Broker": broker, "Target": "Producer", "Producers": 4, "Consumers": count}
+                prod_row = {
+                    "Broker": broker, 
+                    "Target": "Producer", 
+                    "Producers": count, # 🌟 Fixed hardcoded 4 to dynamic count
+                    "Consumers": 0
+                }
                 prod_row.update(prod_metrics)
                 rows.append(prod_row)
 
-            # Consumers
-            cons_path = f"{BASE_DIR}/sc4/{broker}_consumer-only{count}.prom"
+            cons_path = f"{BASE_DIR}/sc4/{broker}_consumer-only_run{count}.prom"
             cons_metrics = get_all_metrics(cons_path)
             if cons_metrics:
-                cons_row = {"Broker": broker, "Target": "Consumer", "Producers": 0, "Consumers": count}
+                cons_row = {
+                    "Broker": broker, 
+                    "Target": "Consumer", 
+                    "Producers": 0, 
+                    "Consumers": count
+                }
                 cons_row.update(cons_metrics)
                 rows.append(cons_row)
             

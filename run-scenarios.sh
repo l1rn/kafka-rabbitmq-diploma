@@ -72,10 +72,12 @@ third_scenario (){
 }
 
 fourth_scenario() {
+  read -p "Skip producer testing and test consumer only with preprolating producers? (Y/n): " ans
   SIZE=1024
   CLIENT_COUNT=(1 4 16)
   MESSAGE_COUNT=50000
-  
+  PARTITIONS=16
+
   for broker in ${BROKERS[@]}; do
     for count in ${CLIENT_COUNT[@]}; do
       echo "[$(date)] Pre-populating for consumer test: broker=$broker, messages=$MESSAGE_COUNT"
@@ -87,15 +89,14 @@ fourth_scenario() {
         --producers=4 \
         --metrics-textfile="shared_metrics/sc4/${broker}_producer_prepopulate_run${count}.prom"
 
-      sleep 5
-      echo "[$(date)] Running 5th scenario (CONSUMER): broker=$broker, consumers=$count"
+      echo "[$(date)] Running 4th scenario (CONSUMER): broker=$broker, consumers=$count"
       ./bin/benchmark \
         --broker=$broker \
         --size=$SIZE \
         --mode=consumer \
         --count=$MESSAGE_COUNT \
         --consumers=$count \
-        --metrics-textfile="shared_metrics/sc4/${broker}_consumer-only${count}.prom"
+        --metrics-textfile="shared_metrics/sc4/${broker}_consumer-only_run${count}.prom"
       sleep 5
     done
   done

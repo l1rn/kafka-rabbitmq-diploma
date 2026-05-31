@@ -1,0 +1,8 @@
+benchmark_start_time_seconds{broker="rabbitmq",mode="producer"} 1780232114
+benchmark_total_messages{broker="rabbitmq",mode="producer"} 50000
+benchmark_duration_seconds{broker="rabbitmq",mode="producer"} 3.660418
+benchmark_throughput_msg_per_sec{broker="rabbitmq",mode="producer"} 13659.64
+benchmark_throughput_mb_per_sec{broker="rabbitmq",mode="producer"} 13.34
+benchmark_latency_p50_seconds{broker="rabbitmq",mode="producer"} 0.000272
+benchmark_latency_p95_seconds{broker="rabbitmq",mode="producer"} 0.000433
+benchmark_latency_p99_seconds{broker="rabbitmq",mode="producer"} 0.000561

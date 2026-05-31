@@ -1,0 +1,8 @@
+benchmark_start_time_seconds{broker="rabbitmq",mode="consumer"} 1780232761
+benchmark_total_messages{broker="rabbitmq",mode="consumer"} 50000
+benchmark_duration_seconds{broker="rabbitmq",mode="consumer"} 0.585000
+benchmark_throughput_msg_per_sec{broker="rabbitmq",mode="consumer"} 85470.16
+benchmark_throughput_mb_per_sec{broker="rabbitmq",mode="consumer"} 83.47
+benchmark_latency_p50_seconds{broker="rabbitmq",mode="consumer"} 7.884044
+benchmark_latency_p95_seconds{broker="rabbitmq",mode="consumer"} 9.721547
+benchmark_latency_p99_seconds{broker="rabbitmq",mode="consumer"} 9.832755
