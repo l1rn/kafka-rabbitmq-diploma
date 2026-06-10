@@ -16,7 +16,7 @@ first_scenario () {
           --count=10000 \
           --producers=1 \
           --consumers=1 \
-          --metrics-textfile="shared_metrics/sc1/${broker}_size${size}_run${r}.prom"
+          --metrics-textfile="scenarios/sc1/${broker}_size${size}_run${r}.prom"
         
         sleep 10
       done
@@ -40,7 +40,7 @@ second_scenario () {
           --producers=$count \
           --consumers=$count \
           --count=$MESSAGE_COUNT \
-          --metrics-textfile="shared_metrics/sc2/${broker}_producer${count}_consumer${count}_run${r}.prom"
+          --metrics-textfile="scenarios/sc2/${broker}_producer${count}_consumer${count}_run${r}.prom"
         sleep 10
       done
     done
@@ -65,7 +65,7 @@ third_scenario (){
         --count=$MESSAGE_COUNT \
         --consumers=$CLIENT_COUNT \
         --producers=$CLIENT_COUNT \
-        --metrics-textfile="shared_metrics/sc3/${broker}_producer${CLIENT_COUNT}_consumer${CLIENT_COUNT}_delivery-${deliveryMode}_run${r}.prom"
+        --metrics-textfile="scenarios/sc3/${broker}_producer${CLIENT_COUNT}_consumer${CLIENT_COUNT}_delivery-${deliveryMode}_run${r}.prom"
       done
     done
   done
@@ -87,8 +87,9 @@ fourth_scenario() {
         --mode=producer \
         --count=$MESSAGE_COUNT \
         --producers=4 \
-        --metrics-textfile="shared_metrics/sc4/${broker}_producer_prepopulate_run${count}.prom"
+        --metrics-textfile="scenarios/sc4/${broker}_producer_prepopulate_run${count}.prom"
 
+      sleep 5
       echo "[$(date)] Running 4th scenario (CONSUMER): broker=$broker, consumers=$count"
       ./bin/benchmark \
         --broker=$broker \
@@ -96,7 +97,7 @@ fourth_scenario() {
         --mode=consumer \
         --count=$MESSAGE_COUNT \
         --consumers=$count \
-        --metrics-textfile="shared_metrics/sc4/${broker}_consumer-only_run${count}.prom"
+        --metrics-textfile="scenarios/sc4/${broker}_consumer-only_run${count}.prom"
       sleep 5
     done
   done

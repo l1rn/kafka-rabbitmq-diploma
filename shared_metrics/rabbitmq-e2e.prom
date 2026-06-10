@@ -1,8 +1,5 @@
-benchmark_start_time_seconds{broker="rabbitmq",mode="e2e"} 1780232019
-benchmark_total_messages{broker="rabbitmq",mode="e2e"} 10000
-benchmark_duration_seconds{broker="rabbitmq",mode="e2e"} 0.895850
-benchmark_throughput_msg_per_sec{broker="rabbitmq",mode="e2e"} 11140.22
-benchmark_throughput_mb_per_sec{broker="rabbitmq",mode="e2e"} 10.88
-benchmark_latency_p50_seconds{broker="rabbitmq",mode="e2e"} 0.000098
-benchmark_latency_p95_seconds{broker="rabbitmq",mode="e2e"} 0.000129
-benchmark_latency_p99_seconds{broker="rabbitmq",mode="e2e"} 0.000205
+benchmark_start_time_seconds{broker="rabbitmq",mode="e2e"} 1781078986
+benchmark_total_messages{broker="rabbitmq",mode="e2e"} 6430947
+benchmark_duration_seconds{broker="rabbitmq",mode="e2e"} 696.000070
+benchmark_throughput_msg_per_sec{broker="rabbitmq",mode="e2e"} 9239.87
+benchmark_throughput_mb_per_sec{broker="rabbitmq",mode="e2e"} 9.02
